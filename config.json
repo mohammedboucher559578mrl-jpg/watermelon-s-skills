@@ -1,0 +1,11 @@
+{
+  "mode": "fast",
+  "llm_provider": "none",
+  "ollama_url": "http://localhost:11434",
+  "ollama_model": "qwen2.5",
+  "openai_model": "gpt-4o-mini",
+  "openai_api_key": "",
+  "anthropic_model": "claude-sonnet-4-6",
+  "anthropic_api_key": "",
+  "batch_size": 50
+}

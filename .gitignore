@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Claude Code 本地配置（包含个人权限设置）
+.claude/
+.claude*/
+
+# 临时文件
+*.tmp
+*.swp
+*~
+
+# 数据文件（包含用户个人词频数据）
+# 如需上传可删除下面这行
+data/
